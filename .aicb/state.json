@@ -13,7 +13,7 @@
       "path": "c:\\Users\\admin\\cloudwise\\AGENTS.md",
       "pinnedBy": "auto:spec",
       "note": "Multi-agent instructions",
-      "pinnedAt": 1798381004542,
+      "pinnedAt": 1798383778608,
       "auto": "spec",
       "role": "spec"
     },
@@ -47,10 +47,10 @@
     },
     {
       "path": "c:\\Users\\admin\\cloudwise\\app\\layout.tsx",
-      "pinnedBy": "auto:backfill",
-      "pinnedAt": 1798380983237,
+      "pinnedBy": "auto:editor",
+      "pinnedAt": 1798384386334,
       "auto": "recent-edit",
-      "expiresAt": 1798384583237
+      "expiresAt": 1798387986334
     },
     {
       "path": "c:\\Users\\admin\\cloudwise\\eslint.config.mjs",
@@ -63,7 +63,7 @@
       "path": "c:\\Users\\admin\\cloudwise\\README.md",
       "pinnedBy": "auto:spec",
       "note": "Project README",
-      "pinnedAt": 1798381004542,
+      "pinnedAt": 1798383778608,
       "auto": "spec",
       "role": "spec"
     },
@@ -87,8 +87,23 @@
       "pinnedAt": 1798382029817,
       "auto": "recent-edit",
       "expiresAt": 1798385629817
+    },
+    {
+      "path": "c:\\Users\\admin\\cloudwise\\ARCHITECTURE.md",
+      "pinnedBy": "auto:spec",
+      "note": "Architecture spec",
+      "pinnedAt": 1798383778608,
+      "auto": "spec",
+      "role": "spec"
+    },
+    {
+      "path": "c:\\Users\\admin\\cloudwise\\app\\globals.css",
+      "pinnedBy": "auto:editor",
+      "pinnedAt": 1798384418820,
+      "auto": "recent-edit",
+      "expiresAt": 1798388018820
     }
   ],
   "skills": [],
-  "updatedAt": 1798382111929
+  "updatedAt": 1798384418820
 }
