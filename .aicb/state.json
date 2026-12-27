@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "thoughts": [],
+  "pinnedFiles": [
+    {
+      "path": "c:\\Users\\admin\\cloudwise\\next-env.d.ts",
+      "pinnedBy": "auto:backfill",
+      "pinnedAt": 1798380983237,
+      "auto": "recent-edit",
+      "expiresAt": 1798384583237
+    },
+    {
+      "path": "c:\\Users\\admin\\cloudwise\\AGENTS.md",
+      "pinnedBy": "auto:spec",
+      "note": "Multi-agent instructions",
+      "pinnedAt": 1798381004542,
+      "auto": "spec",
+      "role": "spec"
+    },
+    {
+      "path": "c:\\Users\\admin\\cloudwise\\package.json",
+      "pinnedBy": "auto:backfill",
+      "pinnedAt": 1798380983237,
+      "auto": "recent-edit",
+      "expiresAt": 1798384583237
+    },
+    {
+      "path": "c:\\Users\\admin\\cloudwise\\tsconfig.json",
+      "pinnedBy": "auto:backfill",
+      "pinnedAt": 1798380983237,
+      "auto": "recent-edit",
+      "expiresAt": 1798384583237
+    },
+    {
+      "path": "c:\\Users\\admin\\cloudwise\\next.config.ts",
+      "pinnedBy": "auto:backfill",
+      "pinnedAt": 1798380983237,
+      "auto": "recent-edit",
+      "expiresAt": 1798384583237
+    },
+    {
+      "path": "c:\\Users\\admin\\cloudwise\\app\\page.tsx",
+      "pinnedBy": "auto:editor",
+      "pinnedAt": 1798382111929,
+      "auto": "recent-edit",
+      "expiresAt": 1798385711929
+    },
+    {
+      "path": "c:\\Users\\admin\\cloudwise\\app\\layout.tsx",
+      "pinnedBy": "auto:backfill",
+      "pinnedAt": 1798380983237,
+      "auto": "recent-edit",
+      "expiresAt": 1798384583237
+    },
+    {
+      "path": "c:\\Users\\admin\\cloudwise\\eslint.config.mjs",
+      "pinnedBy": "auto:backfill",
+      "pinnedAt": 1798380983237,
+      "auto": "recent-edit",
+      "expiresAt": 1798384583237
+    },
+    {
+      "path": "c:\\Users\\admin\\cloudwise\\README.md",
+      "pinnedBy": "auto:spec",
+      "note": "Project README",
+      "pinnedAt": 1798381004542,
+      "auto": "spec",
+      "role": "spec"
+    },
+    {
+      "path": "c:\\Users\\admin\\cloudwise\\lib\\cloudConfig.ts",
+      "pinnedBy": "auto:editor",
+      "pinnedAt": 1798381477491,
+      "auto": "recent-edit",
+      "expiresAt": 1798385077491
+    },
+    {
+      "path": "c:\\Users\\admin\\cloudwise\\lib\\recommendation.ts",
+      "pinnedBy": "auto:editor",
+      "pinnedAt": 1798381486582,
+      "auto": "recent-edit",
+      "expiresAt": 1798385086582
+    },
+    {
+      "path": "c:\\Users\\admin\\cloudwise\\lib\\costCalculator.ts",
+      "pinnedBy": "auto:editor",
+      "pinnedAt": 1798382029817,
+      "auto": "recent-edit",
+      "expiresAt": 1798385629817
+    }
+  ],
+  "skills": [],
+  "updatedAt": 1798382111929
+}
