@@ -3,13 +3,6 @@
   "thoughts": [],
   "pinnedFiles": [
     {
-      "path": "c:\\Users\\admin\\cloudwise\\next-env.d.ts",
-      "pinnedBy": "auto:backfill",
-      "pinnedAt": 1798380983237,
-      "auto": "recent-edit",
-      "expiresAt": 1798384583237
-    },
-    {
       "path": "c:\\Users\\admin\\cloudwise\\AGENTS.md",
       "pinnedBy": "auto:spec",
       "note": "Multi-agent instructions",
@@ -18,46 +11,11 @@
       "role": "spec"
     },
     {
-      "path": "c:\\Users\\admin\\cloudwise\\package.json",
-      "pinnedBy": "auto:backfill",
-      "pinnedAt": 1798380983237,
-      "auto": "recent-edit",
-      "expiresAt": 1798384583237
-    },
-    {
-      "path": "c:\\Users\\admin\\cloudwise\\tsconfig.json",
-      "pinnedBy": "auto:backfill",
-      "pinnedAt": 1798380983237,
-      "auto": "recent-edit",
-      "expiresAt": 1798384583237
-    },
-    {
-      "path": "c:\\Users\\admin\\cloudwise\\next.config.ts",
-      "pinnedBy": "auto:backfill",
-      "pinnedAt": 1798380983237,
-      "auto": "recent-edit",
-      "expiresAt": 1798384583237
-    },
-    {
-      "path": "c:\\Users\\admin\\cloudwise\\app\\page.tsx",
-      "pinnedBy": "auto:editor",
-      "pinnedAt": 1798382111929,
-      "auto": "recent-edit",
-      "expiresAt": 1798385711929
-    },
-    {
       "path": "c:\\Users\\admin\\cloudwise\\app\\layout.tsx",
       "pinnedBy": "auto:editor",
       "pinnedAt": 1798384386334,
       "auto": "recent-edit",
       "expiresAt": 1798387986334
-    },
-    {
-      "path": "c:\\Users\\admin\\cloudwise\\eslint.config.mjs",
-      "pinnedBy": "auto:backfill",
-      "pinnedAt": 1798380983237,
-      "auto": "recent-edit",
-      "expiresAt": 1798384583237
     },
     {
       "path": "c:\\Users\\admin\\cloudwise\\README.md",
@@ -68,25 +26,18 @@
       "role": "spec"
     },
     {
-      "path": "c:\\Users\\admin\\cloudwise\\lib\\cloudConfig.ts",
-      "pinnedBy": "auto:editor",
-      "pinnedAt": 1798381477491,
-      "auto": "recent-edit",
-      "expiresAt": 1798385077491
-    },
-    {
       "path": "c:\\Users\\admin\\cloudwise\\lib\\recommendation.ts",
       "pinnedBy": "auto:editor",
-      "pinnedAt": 1798381486582,
+      "pinnedAt": 1798384837559,
       "auto": "recent-edit",
-      "expiresAt": 1798385086582
+      "expiresAt": 1798388437559
     },
     {
       "path": "c:\\Users\\admin\\cloudwise\\lib\\costCalculator.ts",
       "pinnedBy": "auto:editor",
-      "pinnedAt": 1798382029817,
+      "pinnedAt": 1798384835563,
       "auto": "recent-edit",
-      "expiresAt": 1798385629817
+      "expiresAt": 1798388435563
     },
     {
       "path": "c:\\Users\\admin\\cloudwise\\ARCHITECTURE.md",
@@ -99,11 +50,32 @@
     {
       "path": "c:\\Users\\admin\\cloudwise\\app\\globals.css",
       "pinnedBy": "auto:editor",
-      "pinnedAt": 1798384418820,
-      "auto": "recent-edit",
-      "expiresAt": 1798388018820
+      "pinnedAt": 1798384704694,
+      "auto": "dwell",
+      "expiresAt": 1798388304693
+    },
+    {
+      "path": "c:\\Users\\admin\\cloudwise\\.env.local",
+      "pinnedBy": "auto:editor",
+      "pinnedAt": 1798385154468,
+      "auto": "dwell",
+      "expiresAt": 1798388754468
+    },
+    {
+      "path": "c:\\Users\\admin\\cloudwise\\app\\health\\route.ts",
+      "pinnedBy": "auto:editor",
+      "pinnedAt": 1798386130843,
+      "auto": "dwell",
+      "expiresAt": 1798389730843
+    },
+    {
+      "path": "c:\\Users\\admin\\cloudwise\\next.config.ts",
+      "pinnedBy": "auto:editor",
+      "pinnedAt": 1798386685599,
+      "auto": "dwell",
+      "expiresAt": 1798390285599
     }
   ],
   "skills": [],
-  "updatedAt": 1798384418820
+  "updatedAt": 1798386685599
 }
